@@ -1,0 +1,128 @@
+/* Body + Romantic Pulsating Gradient */
+body{
+margin:0;
+font-family:sans-serif;
+text-align:center;
+color:white;
+overflow:hidden;
+background:linear-gradient(-45deg,#ff4d94,#ff99cc,#7b2cbf,#000000);
+background-size:400% 400%;
+animation:bg 15s infinite alternate;
+}
+@keyframes bg{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+/* Lovers silhouette */
+#loversBg{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+height:100%;
+background:url('lovers.png') no-repeat bottom center;
+background-size:contain;
+pointer-events:none;
+z-index:-1;
+opacity:0.7;
+animation:loversFloat 10s infinite alternate;
+}
+@keyframes loversFloat{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+
+.page{
+width:90%;
+max-width:420px;
+margin:auto;
+padding-top:60px;
+}
+.hidden{display:none;}
+button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+background:#ff4d94;
+color:white;
+font-size:16px;
+margin-top:20px;
+}
+input{padding:10px;border-radius:10px;border:none;width:70%;}
+
+/* Floating hearts */
+.heart{
+position:fixed;
+font-size:20px;
+animation:float 6s linear forwards;
+text-shadow:0 0 5px #ff4d94,0 0 10px #ff4d94;
+}
+@keyframes float{
+0%{transform:translateY(100vh) scale(0.8);opacity:1;}
+100%{transform:translateY(-10vh) scale(1.2);opacity:0;}
+}
+
+/* Rose petals */
+.petal{
+position:fixed;
+font-size:18px;
+animation:fall 8s linear forwards;
+text-shadow:0 0 5px #ff4d88,0 0 10px #ff88aa;
+}
+@keyframes fall{
+0%{transform:translateY(-10vh) rotate(0deg);opacity:1;}
+100%{transform:translateY(100vh) rotate(360deg);opacity:0;}
+}
+
+/* Birthday icons */
+#effectArea{position:relative;width:100%;height:150px;margin-top:10px;pointer-events:none;overflow:visible;}
+#effectArea span{font-size:20px;color:#ff4d94;position:absolute;user-select:none;text-shadow:0 0 5px #fff,0 0 10px #ff99cc;}
+
+/* Flower */
+.flower{font-size:80px;animation:bounce 2s infinite;}
+@keyframes bounce{50%{transform:translateY(-15px)}}
+
+/* Teddy */
+.teddy{font-size:120px;animation:teddyBounce 2s infinite;}
+@keyframes teddyBounce{50%{transform:translateY(-15px)}}
+
+/* Typing */
+.typing{border-right:2px solid white;white-space:pre-line;}
+
+/* Chatbox */
+.chatBox{background:#fff7f0;color:#333;padding:20px;border-radius:15px;width:90%;max-width:350px;margin:auto;text-align:left;margin-top:20px;}
+
+/* Shooting stars */
+.shootingStar{position:fixed;color:white;font-size:16px;opacity:0.8;pointer-events:none;text-shadow:0 0 5px #fff,0 0 10px #99f;}
+
+/* Balloons */
+.balloon{position:fixed;font-size:30px;pointer-events:none;text-shadow:0 0 5px #ff88cc,0 0 10px #ff55aa;}
+
+/* Music visualizer */
+#visualizer{
+position:fixed;
+bottom:0;
+left:50%;
+transform:translateX(-50%);
+height:100px;
+width:90%;
+display:flex;
+align-items:flex-end;
+justify-content:space-between;
+pointer-events:none;
+z-index:5;
+}
+.bar{width:5px;background:linear-gradient(to top,#ff4d94,#ff99cc);border-radius:2px;animation:barPulse 0.1s linear infinite;}
+@keyframes barPulse{0%{height:10px;}50%{height:30px;}100%{height:10px;}}
+
+/* Slideshow */
+#slideshow {position: relative;width: 100%; max-width: 400px;margin: 20px auto;height: 500px;overflow: hidden;border-radius: 20px;box-shadow: 0 0 20px rgba(255,0,150,0.5);}
+.slide {position: absolute;width: 100%;height: 100%;object-fit: cover;opacity: 0;transition: opacity 1s ease-in-out;}
+.slide.active {opacity: 1;}
+
+/* Proposal Response Images */
+.responseImage{width:90%;max-width:400px;border-radius:20px;margin:20px auto;display:block;}
+#yesText, #maybeText{font-size:24px;margin-top:10px;color:#ff4d94;font-weight:bold;}

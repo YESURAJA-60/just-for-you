@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onclick="heartExplosion(event)">
+
+<audio id="music" loop>
+  <source src="romantic.mp3" type="audio/mpeg">
+</audio>
+
+<div id="visualizer"></div>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage" class="page">
+<h1>✨ A Little Secret For You ✨</h1>
+<p>Sometimes distance hides many feelings... But today something special is waiting here just for you.</p>
+<input id="nameInput" placeholder="Enter your name">
+<button onclick="checkName()">Open Surprise</button>
+</div>
+
+<!-- FLOWER PAGE -->
+<div id="flowerPage" class="page hidden">
+<h2>Touch The Flower 🌸</h2>
+<div class="flower" onclick="openFlower()">🌸</div>
+</div>
+
+<!-- BIRTHDAY PAGE -->
+<div id="birthdayPage" class="page hidden">
+<h2 id="ageTitle"></h2>
+<p id="wishText"></p>
+<div id="effectArea"></div>
+<button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PHOTO MEMORY SLIDESHOW -->
+<div id="slideshowPage" class="page hidden">
+<h2>📸 Our Memories</h2>
+<div id="slideshow">
+  <img src="https://wallpapers.com/images/hd/long-distance-relationship-anime-boy-n6vinumwzmjtgas7.jpg" class="slide active">
+  <img src="https://wallpapersok.com/images/thumbnail/long-distance-relationship-moon-q3ox946idrxkvnc2.webp" class="slide">
+  <img src="https://wallpapersok.com/images/thumbnail/long-distance-relationship-boy-heart-g5t9lvgzbiagd9e7.webp" class="slide">
+</div>
+<button onclick="openLetter()">Next</button>
+</div>
+
+<!-- LOVE LETTER PAGE -->
+<div id="letterPage" class="page hidden">
+<h2>💌 A Letter For You</h2>
+<div class="letter" onclick="openPaper()">📩</div>
+<p class="letterText typing"></p>
+<button onclick="openStory()">Next</button>
+</div>
+
+<!-- LOVE STORY PAGE -->
+<div id="storyPage" class="page hidden">
+<h2>💬 Love Story</h2>
+<div class="chatBox">
+<p id="chatText" class="typing"></p>
+</div>
+<button onclick="openTeddy()">Next</button>
+</div>
+
+<!-- TEDDY PAGE -->
+<div id="teddyPage" class="page hidden">
+<h1>🧸 Your Special Gift</h1>
+<div class="teddy">🧸</div>
+<p>This is your birthday gift... I wanted to give you a real teddy but distance didn’t allow me. This little surprise is to see you smile ❤️</p>
+<button onclick="openProposal()">Final Surprise</button>
+</div>
+
+<!-- PROPOSAL PAGE -->
+<div id="proposalPage" class="page hidden">
+<h1>💍 One Last Question</h1>
+<p>In this big world... My heart chose you. Will you stay in my life forever?</p>
+<button onclick="yes()">YES ❤️</button>
+<button onclick="no()">😢 Maybe later</button>
+</div>
+
+<!-- YES RESPONSE -->
+<div id="yesPage" class="page hidden">
+<img src="https://i.pinimg.com/736x/c1/ef/e2/c1efe238ef4f1743cac4475abd74acff.jpg" class="responseImage">
+<p id="yesText" class="typing"></p>
+</div>
+
+<!-- MAYBE LATER RESPONSE -->
+<div id="maybePage" class="page hidden">
+<img src="https://img.freepik.com/premium-photo/backdrop-style-makoto-shinkai_931878-138428.jpg" class="responseImage">
+<p id="maybeText" class="typing"></p>
+</div>
+
+<!-- Background containers -->
+<div id="heartContainer"></div>
+<div id="petalsContainer"></div>
+<div id="starsContainer"></div>
+<div id="loversBg"></div>
+<div id="balloonsContainer"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
