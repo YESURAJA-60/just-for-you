@@ -1,7 +1,7 @@
-let allowedName="hername";
+let allowedName="bhumika";
 let page=1;
 let titles=["A Little Angel Arrived","Happiness Grew","A Star Was Growing","A Smile Started Shining","Joy Everywhere","Dreams Began","Someone Special","A Colorful Life","Sweet Moments","A Bright Journey","A Shining Heart","Precious Soul","Beautiful Story","Unforgettable Smile","Magical Smile","Truly Special","Your 17th Chapter"];
-let wishes=["The day you turned 1 the world received a little angel.","At 2 your smile started making everyone happy.","At 3 the world became brighter.","At 4 happiness followed you.","At 5 laughter surrounded you.","At 6 dreams slowly began.","At 7 you became someone special.","At 8 life became colorful.","At 9 sweetness filled your world.","At 10 your journey shined brighter.","At 11 your heart started glowing.","At 12 you became precious.","At 13 your story became beautiful.","At 14 you became unforgettable.","At 15 magic followed your smile.","At 16 you became truly special.","Today you are 17 and even from far away my heart celebrates you."];
+let wishes=["The day you turned 1 the world received a little angel.","At 2 your smile started making everyone happy.","At 3 the world became brighter.","At 4 happiness followed you.","At 5 laughter surrounded you.","At 6 dreams slowly began.","At 7 you became someone special.","At 8 life became colorful.","At 9 sweetness filled your world.","At 10 your journey shined brighter.","At 11 your heart started glowing.","At 12 you became precious.","At 13 your story became beautiful.","At 14 you became unforgettable.","At 15 magic followed your smile.","At 16 you became truly special.","This year now you are 17 and even from far away my heart celebrates you."];
 
 // LOGIN
 function checkName(){
